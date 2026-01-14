@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .font-roboto {
+        font-family: "Roboto", sans-serif;
+      }
+      .font-bebas-neue {
+        font-family: "Bebas Neue", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="font-roboto">
+    <header class="bg-[#FFFBF0]">
+      <nav class="flex justify-between ">
+        <h2 class="font-bold text-2.1xl"><span class="text-[#A4BC46]">Penguin</span> Fashion</h2>
+        <div>
+          <ul class="md:flex gap-[20px]">
+            <li><a href="/">Home</a></li>
+            <li><a href="/">Woman jacket</a></li>
+            <li><a href="/">Man-jacket</a></li>
+            <li><a href="/">Service</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div
+        class="md:flex justify-between items-center mr-[100px] ml-[100px] mt-[100px] mb-[100px]"
+      >
+        <div class="">
+          <h1
+            class="text-[#363958] text-6xl font-normal font-bebas-neue uppercase"
+          >
+            <span class="text-[#FABE4C]">Be the Penguins</span><br />
+            of Winter
+          </h1>
+          <h3 class="text-base text-[#3E3E3E]">
+            Lorem Ipsum is simply dummy text of the printing <br />
+            and typesetting industry.
+          </h3>
+          <button
+            class="text-[#FFFFFF] bg-[#A4BC46] rounded-md px-px pb-[10px] pt-[10px] pl-[20px] pr-[20px] flex"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+              />
+            </svg>
+            BUY NOW
+          </button>
+        </div>
+        <div>
+          <img src="./images/model.png" alt="" />
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- woaman-jacet -->
+      <div class="max-w-5xl mx-auto">
+        <h3 class="text-5xl uppercase font-bebas-neue text-[#363958]">
+          W0Man Jacket
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Jacket-card1-->
+          <div class="p-5 drop-shadow-lg rounded-3xl space-y-4">
+            <img
+              class="rounded-3xl p-5 bg-[#F1F1F1]"
+              src="./images/jacket-1.png"
+              alt=""
+            />
+            <h3 class="text-2xl font-bold text-[#3363958]">
+              Yellow Coat Jacket
+            </h3>
+            <p>
+              Lorem Ipsum is simply dummy text of the <br />
+              printing and typesetting industry.
+            </p>
+            <div class="flex justify-between">
+              <h4 class="text-[#FABE4C] text-4xl mr-[10px]">$234</h4>
+              <button
+                class="text-[#FFFFFF] bg-[#A4BC46] rounded-md px-px pb-[10px] pt-[10px] pl-[20px] pr-[20px] flex"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+                BUY NOW
+              </button>
+            </div>
+          </div>
+          <!-- Jacket-card2-->
+          <div class="p-5 drop-shadow-lg rounded-3xl space-y-4">
+            <img
+              class="rounded-3xl p-5 bg-[#F1F1F1]"
+              src="./images/jacket-2.png"
+              alt=""
+            />
+            <h3 class="text-2xl font-bold text-[#3363958]">
+              Yellow Coat Jacket
+            </h3>
+            <p>
+              Lorem Ipsum is simply dummy text of the <br />
+              printing and typesetting industry.
+            </p>
+            <div class="flex justify-between">
+              <h4 class="text-[#FABE4C] text-4xl mr-[10px]">$234</h4>
+              <button
+                class="text-[#FFFFFF] bg-[#A4BC46] rounded-md px-px pb-[10px] pt-[10px] pl-[20px] pr-[20px] flex"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+                BUY NOW
+              </button>
+            </div>
+          </div>
+          <!-- Jacket-card3-->
+          <div class="p-5 drop-shadow-lg rounded-3xl space-y-4">
+            <img
+              class="rounded-3xl p-5 bg-[#F1F1F1]"
+              src="./images/jacket-3.png"
+              alt=""
+            />
+            <h3 class="text-2xl font-bold text-[#3363958]">
+              Yellow Coat Jacket
+            </h3>
+            <p>
+              Lorem Ipsum is simply dummy text of the <br />
+              printing and typesetting industry.
+            </p>
+            <div class="flex justify-between">
+              <h4 class="text-[#FABE4C] text-4xl mr-[10px]">$234</h4>
+              <button
+                class="text-[#FFFFFF] bg-[#A4BC46] rounded-md px-px pb-[10px] pt-[10px] pl-[20px] pr-[20px] flex"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+                BUY NOW
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- man-jacket -->
+
+      <div class="max-w-5xl mx-auto">
+        <h3 class="text-5xl uppercase font-bebas-neue text-[#363958]">
+          MAN Jacket
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Jacket-card4-->
+          <div class="p-5 drop-shadow-lg rounded-3xl space-y-4">
+            <img
+              class="rounded-3xl p-5 bg-[#F1F1F1]"
+              src="./images/jacket-4.png"
+              alt=""
+            />
+            <h3 class="text-2xl font-bold text-[#3363958]">
+              Yellow Coat Jacket
+            </h3>
+            <p>
+              Lorem Ipsum is simply dummy text of the <br />
+              printing and typesetting industry.
+            </p>
+            <div class="flex justify-between">
+              <h4 class="text-[#FABE4C] text-4xl mr-[10px]">$234</h4>
+              <button
+                class="text-[#FFFFFF] bg-[#A4BC46] rounded-md px-px pb-[10px] pt-[10px] pl-[20px] pr-[20px] flex"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+                BUY NOW
+              </button>
+            </div>
+          </div>
+          <!-- Jacket-card5-->
+          <div class="p-5 drop-shadow-lg rounded-3xl space-y-4">
+            <img
+              class="rounded-3xl p-5 bg-[#F1F1F1]"
+              src="./images/jacket-5.png"
+              alt=""
+            />
+            <h3 class="text-2xl font-bold text-[#3363958]">
+              Yellow Coat Jacket
+            </h3>
+            <p>
+              Lorem Ipsum is simply dummy text of the <br />
+              printing and typesetting industry.
+            </p>
+            <div class="flex justify-between">
+              <h4 class="text-[#FABE4C] text-4xl mr-[10px]">$234</h4>
+              <button
+                class="text-[#FFFFFF] bg-[#A4BC46] rounded-md px-px pb-[10px] pt-[10px] pl-[20px] pr-[20px] flex"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+                BUY NOW
+              </button>
+            </div>
+          </div>
+          <!-- Jacket-card6-->
+          <div class="p-5 drop-shadow-lg rounded-3xl space-y-4">
+            <img
+              class="rounded-3xl p-5 bg-[#F1F1F1]"
+              src="./images/jacket-6.png"
+              alt=""
+            />
+            <h3 class="text-2xl font-bold text-[#3363958]">
+              Yellow Coat Jacket
+            </h3>
+            <p>
+              Lorem Ipsum is simply dummy text of the <br />
+              printing and typesetting industry.
+            </p>
+            <div class="flex justify-between">
+              <h4 class="text-[#FABE4C] text-4xl mr-[10px]">$234</h4>
+              <button
+                class="text-[#FFFFFF] bg-[#A4BC46] rounded-md px-px pb-[10px] pt-[10px] pl-[20px] pr-[20px] flex"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"
+                  />
+                </svg>
+                BUY NOW
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="max-w-5xl mx-auto mt-[100px]">
+    <div class=" lg:flex justify-between ">
+         <div class="mb-[50px] ">
+          <div class=" drop-shadow-lg rounded-3xl items-center justify-center justify-items-center lg:flex   bg-[#FFFFFF] mt-[10px] mr-[30px]    ">
+          <img class="h-[70px] w-[70px]" src="./icons/house.png" alt="" />
+          <div class="ml-[20px]">
+            <h4 class="font-bold text-2xl ">Find the Perfect Fit</h4>
+            <p class="">
+              Everybody is different, which is why we <br />
+              offer styles for every body.
+            </p>
+          </div>
+          </div>
+          <div class=" drop-shadow-lg rounded-3xl items-center justify-center justify-items-center lg:flex   bg-[#FFFFFF] mt-[10px] mr-[30px]    ">
+          <img class="h-[70px] w-[70px]" src="./icons/question.png" alt="" />
+          <div class="ml-[20px]">
+            <h4 class="font-bold text-2xl ">Find the Perfect Fit</h4>
+            <p class="">
+              Everybody is different, which is why we <br />
+              offer styles for every body.
+            </p>
+          </div>
+          </div>
+        <div class=" drop-shadow-lg rounded-3xl items-center justify-center justify-items-center lg:flex   bg-[#FFFFFF] mt-[10px] mr-[30px]    ">
+          <img class="h-[70px] w-[70px]" src="./icons/box.png" alt="" />
+          <div class="ml-[20px]">
+            <h4 class="font-bold text-2xl ">Find the Perfect Fit</h4>
+            <p class="">
+              Everybody is different, which is why we <br />
+              offer styles for every body.
+            </p>
+          </div>
+          </div>
+         </div>
+        <div class="lg:mb-[5px] lg:w-2xl items-center justify-center mx-auto ">
+          <img src="./images/shopping.png" alt="" />
+        </div>
+      </div>
+      
+    </footer>
+  </body>
+</html>
